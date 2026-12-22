@@ -1,0 +1,7 @@
+{
+  "device": "cpu",
+  "seeds": [42],
+  "epochs": 1,
+  "batch": 1024,
+  "cap": 4096
+}
